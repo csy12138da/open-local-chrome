@@ -1,0 +1,18 @@
+skill: open-local-chrome
+triggers:
+  - open chrome locally
+  - open local chrome
+  - launch chrome on desktop
+  - open browser locally
+  - open site in local chrome
+  - visible chrome
+  - show chrome window
+  - open url in desktop browser
+instructions: |
+  When the user wants to open Chrome on the local desktop:
+  1. Run the wrapper script with the URL if provided
+  2. Use Playwright MCP to continue interacting with the site
+  3. Report any X server or display errors
+  
+  Script path: scripts/open_local_chrome.sh
+  Usage: bash scripts/open_local_chrome.sh [URL]
